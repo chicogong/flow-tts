@@ -1,6 +1,6 @@
 # Development dependencies
 python-dotenv>=1.2.3
-black>=26.5.1
+black>=26.10.1
 isort>=9.0.2
 mypy>=1.20.2
 pytest>=9.1.1
