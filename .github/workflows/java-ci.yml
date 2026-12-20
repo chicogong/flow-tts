@@ -2,12 +2,12 @@ name: Java CI
 
 on:
   push:
-    branches: [main, master]
+    branches: [main]
     paths:
       - 'packages/java/**'
       - '.github/workflows/java-ci.yml'
   pull_request:
-    branches: [main, master]
+    branches: [main]
 
 jobs:
   test:
